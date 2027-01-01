@@ -5,7 +5,7 @@
   "description": "Operational and security plugin for Hermes Agent",
   "license": "MIT",
   "devDependencies": {
-    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/exec": "^8.0.1",
     "conventional-changelog-conventionalcommits": "^9.1.0",
     "semantic-release": "^25.0.9"
   }
